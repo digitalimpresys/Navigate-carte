@@ -150,7 +150,7 @@ jobs:
           {
             echo "Carte nautiche per la SD della T-Deck e del nodo Heltec: Adriatico, da Trieste a Pescara e da Trieste all'Albania."
             echo
-            echo "Scaricare tutti i file carte-adriatico-parteN.zip e scompattarli nella radice della scheda SD: formano la cartella tiles."
+            echo "Scaricare tutti i file carte-adriatico-parteN.zip e scompattarli nella radice della scheda SD (FAT32): formano la cartella tiles. Istruzioni passo per passo nel README del repository."
             echo
             echo "Non sono carte per la navigazione: OpenStreetMap non ha le profondità e i segnalamenti sono inseriti da volontari. Dati © OpenStreetMap contributors, ODbL."
             echo
