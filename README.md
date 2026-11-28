@@ -2,7 +2,7 @@
 
 Carte in stile nautico, disegnate dai dati liberi di OpenStreetMap, per la scheda SD dei plotter Navigate:
 
-- **T-Deck Plus** ([Navplotter-tdeck-plus](https://github.com/digitalimpresys/Navplotter-tdeck-plus)): le mostra sul suo schermo e le passa alla web app del telefono;
+- **T-Deck Plus** ([Navigate-lilygo-tdeck-plus](https://github.com/digitalimpresys/Navigate-lilygo-tdeck-plus)): le mostra sul suo schermo e le passa alla web app del telefono;
 - **nodo Heltec V4 e V3** ([Navigate-heltec-node](https://github.com/digitalimpresys/Navigate-heltec-node)), con un modulo micro SD: le passa alla web app del telefono. La Heltec V2 non ha la SD: la sua web app usa le carte online.
 
 Sulla carta: canali, bassifondi e barene distinti, moli e dighe, fari e fanali con la loro caratteristica, boe e briccole.
@@ -73,4 +73,4 @@ Per unire più zone disegnate separatamente e dividerle in zip: `python tools/pa
 
 ## Storia
 
-Questi file erano in `tools/` e `.github/workflows/` del repository [Navplotter-tdeck-plus](https://github.com/digitalimpresys/Navplotter-tdeck-plus): sono passati qui con la loro storia git.
+Questi file erano in `tools/` e `.github/workflows/` del repository [Navigate-lilygo-tdeck-plus](https://github.com/digitalimpresys/Navigate-lilygo-tdeck-plus): sono passati qui con la loro storia git.
